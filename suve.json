@@ -1,16 +1,16 @@
 {
-  "version": "1.10.3",
+  "version": "1.11.0",
   "description": "Git-like CLI for AWS Parameter Store and Secrets Manager",
   "homepage": "https://github.com/mpyw/suve",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mpyw/suve/releases/download/v1.10.3/suve_1.10.3_windows_amd64.zip",
-      "hash": "00b0939e66b608e61b8745e2462a04b4ae45405c7250d291d7fdfd570030cb0e"
+      "url": "https://github.com/mpyw/suve/releases/download/v1.11.0/suve_1.11.0_windows_amd64.zip",
+      "hash": "6ab2626e08f8834e34493df29eb00871482f888e7b824918f716f67baec1e5e0"
     },
     "arm64": {
-      "url": "https://github.com/mpyw/suve/releases/download/v1.10.3/suve_1.10.3_windows_arm64.zip",
-      "hash": "4070d4d2449c31d14cfb23b0d3476d49e733394b7f36482a7bb1b9b87ca977b8"
+      "url": "https://github.com/mpyw/suve/releases/download/v1.11.0/suve_1.11.0_windows_arm64.zip",
+      "hash": "45267239d0200fe624acdc3abd54210738b795d72cc67c62a4512a39f653285c"
     }
   },
   "bin": "suve.exe"
